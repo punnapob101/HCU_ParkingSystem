@@ -69,7 +69,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         }
 
     } elseif ($action_type == 'OUT') {
-        // ... (โค้ดส่วนขาออก เหมือนเดิมถูกต้องแล้ว) ...
+        
         $sql = "UPDATE parking_sessions 
                 SET time_out = ?, status = 'COMPLETED' 
                 WHERE car_id = ? AND status = 'PARKED'";
